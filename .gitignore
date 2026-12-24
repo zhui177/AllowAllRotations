@@ -1,0 +1,29 @@
+# Gradle and Android build outputs
+.gradle/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Android Studio and IntelliJ user-specific files
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/shelf/
+.idea/httpRequests/
+
+# Generated packages and signing keys
+*.apk
+*.aab
+*.ap_
+*.jks
+*.keystore
+
+# Operating system files
+.DS_Store
+Thumbs.db
